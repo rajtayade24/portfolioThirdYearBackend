@@ -26,7 +26,7 @@ app.use(
   })
 );
 
-app.use(express.json());
+app.use(express.json());i
 
 app.get("/health",(req,res)=>{
     res.json({
